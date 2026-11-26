@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Sky Courier — Island Mail Run</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10131f; height: 100%; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+           background: radial-gradient(120% 90% at 50% 10%, #2a3352 0%, #141827 55%, #0b0e18 100%); }
+  canvas { display: block; width: 100vw; height: 100vh; flex: none; }
+  #hint { position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+          color: #9fb4d8; font: 12px/1.5 "Segoe UI", system-ui, sans-serif; letter-spacing: .04em;
+          text-align: center; user-select: none; }
+  #hint b { color: #ffd9a0; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="sky" width="1280" height="720"></canvas></div>
+<div id="hint"><b>W/S</b> throttle · <b>Arrows / mouse</b> fly · <b>A/D</b> bank · <b>X</b> drop cargo · <b>C</b> camera · <b>R</b> restart</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
